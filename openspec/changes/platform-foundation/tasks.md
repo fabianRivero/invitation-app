@@ -32,19 +32,19 @@ Chain strategy: feature-branch-chain
 
 ## Phase 1: Foundation & Infrastructure
 
-- [ ] 1.1 Scaffold Next.js 15 project with TypeScript, ESLint, Prettier, and module boundary lint rules (`no-restricted-imports`)
-- [ ] 1.2 Create `prisma/schema.prisma` with models: `User`, `Subscription`, `Event`, `Invitation`, `Guest`, `RSVP`, `MediaAsset`
-- [ ] 1.3 Create `src/shared/prisma/client.ts` — singleton Prisma client
-- [ ] 1.4 Create `src/shared/middleware/auth-guard.ts` — protect dashboard routes via Auth.js session check
-- [ ] 1.5 Create `src/shared/middleware/rate-limiter.ts` — IP-based rate limiter for public endpoints
-- [ ] 1.6 Create `src/modules/users/domain/entities/user.ts` and `subscription.ts`
-- [ ] 1.7 Create `src/modules/users/domain/ports/user-repository.ts` interface
-- [ ] 1.8 Create `src/modules/users/infrastructure/prisma-user-repository.ts`
-- [ ] 1.9 Create `src/modules/users/infrastructure/authjs-adapter.ts` — Auth.js v5 Prisma adapter config
-- [ ] 1.10 Create `src/modules/users/application/use-cases/register.ts` and `login.ts`
-- [ ] 1.11 Create `src/modules/users/presentation/actions/auth-actions.ts` — Server Actions for register/login
-- [ ] 1.12 Create `app/(auth)/login/page.tsx` and `app/(auth)/register/page.tsx`
-- [ ] 1.13 Create `src/modules/users/index.ts` — public barrel export
+- [x] 1.1 Scaffold Next.js 15 project with TypeScript, ESLint, Prettier, and module boundary lint rules (`no-restricted-imports`)
+- [x] 1.2 Create `prisma/schema.prisma` with models: `User`, `Subscription`, `Event`, `Invitation`, `Guest`, `RSVP`, `MediaAsset`
+- [x] 1.3 Create `src/shared/prisma/client.ts` — singleton Prisma client
+- [x] 1.4 Create `src/shared/middleware/auth-guard.ts` — protect dashboard routes via Auth.js session check
+- [x] 1.5 Create `src/shared/middleware/rate-limiter.ts` — IP-based rate limiter for public endpoints
+- [x] 1.6 Create `src/modules/users/domain/entities/user.ts` and `subscription.ts`
+- [x] 1.7 Create `src/modules/users/domain/ports/user-repository.ts` interface
+- [x] 1.8 Create `src/modules/users/infrastructure/prisma-user-repository.ts`
+- [x] 1.9 Create `src/modules/users/infrastructure/authjs-adapter.ts` — Auth.js v5 Prisma adapter config
+- [x] 1.10 Create `src/modules/users/application/use-cases/register.ts` and `login.ts`
+- [x] 1.11 Create `src/modules/users/presentation/actions/auth-actions.ts` — Server Actions for register/login
+- [x] 1.12 Create `app/(auth)/login/page.tsx` and `app/(auth)/register/page.tsx`
+- [x] 1.13 Create `src/modules/users/index.ts` — public barrel export
 
 ## Phase 2: Event & Invitation Core
 
