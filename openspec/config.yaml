@@ -1,0 +1,66 @@
+schema: spec-driven
+version: "1.0"
+initialized: "2026-05-23"
+
+project:
+  name: invitaciones
+  description: >
+    Web invitation platform for personalized events (weddings, birthdays, quinceañeras, etc).
+    Future expansion: event planning system.
+
+context: |
+  Stack: Next.js 15 (App Router) + TypeScript + Prisma + PostgreSQL
+  Auth: Auth.js v5 (NextAuth)
+  Media: Cloudinary or S3 (TBD)
+  Styling: CSS Modules / Vanilla CSS
+  Deploy: Vercel (or compatible)
+  Architecture: Modular Monolith + Screaming Architecture + Clean Architecture per module
+  Modules planned: invitations, events, guests, media, users, planning (future)
+  Language: TypeScript only (no Python backend)
+  SEO: Critical — invitation pages must be SSR via Next.js App Router
+
+persistence:
+  mode: openspec
+  engram: false
+
+testing:
+  strict_tdd: true
+  runner: vitest
+  layers:
+    unit: { available: true, tool: vitest }
+    integration: { available: true, tool: "@testing-library/react + vitest" }
+    e2e: { available: true, tool: playwright }
+  coverage:
+    available: true
+    command: "vitest run --coverage"
+  quality:
+    linter: { available: true, command: "eslint ." }
+    type_checker: { available: true, command: "tsc --noEmit" }
+    formatter: { available: true, command: "prettier --check ." }
+
+rules:
+  proposal:
+    - Include rollback plan for risky changes
+    - Identify SEO impact on invitation pages (SSR requirement)
+  specs:
+    - Use Given/When/Then for scenarios
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY)
+    - Document module boundaries explicitly
+  design:
+    - Include sequence diagrams for complex flows
+    - Document architecture decisions with rationale
+    - Enforce Clean Architecture per module (domain/application/infrastructure/presentation)
+  tasks:
+    - Group by phase, use hierarchical numbering
+    - Keep tasks completable in one session
+  apply:
+    - Follow existing code patterns
+    - tdd: true
+    - test_command: "vitest run"
+  verify:
+    - test_command: "vitest run"
+    - build_command: "next build"
+    - type_check_command: "tsc --noEmit"
+    - coverage_threshold: 80
+  archive:
+    - Warn before merging destructive deltas

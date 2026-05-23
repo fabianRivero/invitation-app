@@ -1,0 +1,14 @@
+phase: propose
+status: completed
+date: "2026-05-23"
+change: platform-foundation
+
+dag:
+  explore:    { status: done,    artifact: exploration.md }
+  propose:    { status: done,    artifact: proposal.md }
+  spec:       { status: done,    artifact: specs/ }
+  design:     { status: done,    artifact: design.md }
+  tasks:      { status: done,    artifact: tasks.md }
+  apply:      { status: pending, artifact: — }
+  verify:     { status: pending, artifact: verify-report.md }
+  archive:    { status: pending, artifact: — }
