@@ -9,22 +9,24 @@
 | Chained PRs recommended | Yes |
 | Suggested split | PR 1 → PR 2 → PR 3 → PR 4 → PR 5 |
 | Delivery strategy | ask-on-risk |
-| Chain strategy | pending |
+| Chain strategy | feature-branch-chain |
 
-Decision needed before apply: Yes
+Decision needed before apply: No
 Chained PRs recommended: Yes
-Chain strategy: pending
+Chain strategy: feature-branch-chain
 400-line budget risk: High
 
 ### Suggested Work Units
 
-| Unit | Goal | Likely PR | Notes |
-|---|---|---|---|
-| 1 | Project scaffold + infra + Prisma schema + user-auth | PR 1 | Base for everything; Auth.js, shared middleware, DB |
-| 2 | event-management module | PR 2 | Depends on PR 1 (users auth guard) |
-| 3 | invitation-builder + invitation-display (SSR) | PR 3 | Depends on PR 2 (events exist) |
-| 4 | guest-rsvp + rsvp-dashboard | PR 4 | Depends on PR 3 (invitations exist) |
-| 5 | media-upload (Cloudinary) | PR 5 | Can run parallel to PR 4; depends on PR 3 |
+| Unit | Goal | Branch | Base | PR targets |
+|---|---|---|---|---|
+| 1 | Scaffold + infra + Prisma + user-auth | `feat/platform-foundation` | `main` | tracker branch |
+| 2 | event-management | `feat/pf-event-management` | `feat/platform-foundation` | PR → PR 1 branch |
+| 3 | invitation-builder + invitation-display | `feat/pf-invitations` | `feat/pf-event-management` | PR → PR 2 branch |
+| 4 | guest-rsvp + rsvp-dashboard | `feat/pf-guests` | `feat/pf-invitations` | PR → PR 3 branch |
+| 5 | media-upload (Cloudinary) | `feat/pf-media` | `feat/pf-invitations` | PR → PR 3 branch |
+
+> **Tracker branch**: `feat/platform-foundation` is the integration branch. Only this branch merges to `main` at the end. Each child PR targets its immediate parent branch so diffs stay focused.
 
 ---
 
