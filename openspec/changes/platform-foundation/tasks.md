@@ -66,16 +66,16 @@ Chain strategy: feature-branch-chain
 
 ## Phase 3: Guests & Media
 
-- [ ] 3.1 Create `src/modules/guests/domain/entities/rsvp.ts` and `guest.ts`
-- [ ] 3.2 Create `src/modules/guests/domain/ports/rsvp-repository.ts` interface
-- [ ] 3.3 Create `src/modules/guests/infrastructure/prisma-rsvp-repository.ts`
-- [ ] 3.4 Create use cases: `submit-rsvp.ts` (enforce guest cap, tier check) and `get-rsvp-stats.ts`
-- [ ] 3.5 Create `app/api/rsvp/route.ts` — public POST endpoint with rate limiter middleware
-- [ ] 3.6 Create `app/(dashboard)/events/[id]/guests/page.tsx` — RSVP dashboard with polling + CSV export
-- [ ] 3.7 Create `src/modules/media/domain/entities/media-asset.ts` and `media-repository.ts` port
-- [ ] 3.8 Create `src/modules/media/infrastructure/cloudinary-adapter.ts` — upload, optimize (WebP 1200px), delete
-- [ ] 3.9 Create `src/modules/media/application/use-cases/upload-image.ts` and `delete-image.ts`
-- [ ] 3.10 Create `src/modules/media/presentation/actions/media-actions.ts` — Server Action for upload/delete
+- [x] 3.1 Create `src/modules/guests/domain/entities/rsvp.ts` and `guest.ts`
+- [x] 3.2 Create `src/modules/guests/domain/ports/rsvp-repository.ts` interface
+- [x] 3.3 Create `src/modules/guests/infrastructure/prisma-rsvp-repository.ts`
+- [x] 3.4 Create use cases: `submit-rsvp.ts` (enforce guest cap, tier check) and `get-rsvp-stats.ts`
+- [x] 3.5 Create `app/api/rsvp/route.ts` — public POST endpoint with rate limiter middleware
+- [x] 3.6 Create `app/(dashboard)/events/[id]/guests/page.tsx` — RSVP dashboard with polling + CSV export
+- [x] 3.7 Create `src/modules/media/domain/entities/media-asset.ts` and `media-repository.ts` port
+- [x] 3.8 Create `src/modules/media/infrastructure/cloudinary-adapter.ts` — upload, optimize (WebP 1200px), delete
+- [x] 3.9 Create `src/modules/media/application/use-cases/upload-image.ts` and `delete-image.ts`
+- [x] 3.10 Create `src/modules/media/presentation/actions/media-actions.ts` — Server Action for upload/delete
 
 ## Phase 4: Testing
 
