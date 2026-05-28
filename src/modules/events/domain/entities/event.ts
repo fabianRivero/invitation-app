@@ -27,8 +27,8 @@ export class EventEntity {
   }
 
   archive() {
-    if (this.status === 'draft') {
-      throw new Error('Cannot transition from draft to archived');
+    if (this.status !== 'published') {
+      throw new Error(`Cannot transition from ${this.status} to archived`);
     }
     this.status = 'archived';
     this.updatedAt = new Date();

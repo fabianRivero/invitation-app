@@ -5,7 +5,7 @@ export default function RegisterPage() {
   return (
     <div>
       <h1>Register</h1>
-      <form action={handleRegister}>
+      <form action={handleRegister as any}>
         <label htmlFor="name">Name</label>
         <input id="name" name="name" type="text" required />
         

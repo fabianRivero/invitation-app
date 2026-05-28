@@ -41,6 +41,9 @@ export class PrismaEventRepository implements EventRepository {
         title: event.title,
         slug: event.slug,
         status: event.status,
+        date: new Date(),
+        time: '',
+        venue: '',
       }
     });
     return this.toDomain(record);
