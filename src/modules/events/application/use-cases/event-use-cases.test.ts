@@ -23,10 +23,25 @@ describe('Event Use Cases', () => {
 
   describe('createEvent', () => {
     it('should create and return an event with generated slug', async () => {
+      vi.mocked(mockRepo.findBySlug).mockResolvedValue(null);
       vi.mocked(mockRepo.create).mockImplementation(async (e) => e);
       const event = await createEvent(mockRepo, 'user1', 'wedding', 'My Wedding');
       expect(event.title).toBe('My Wedding');
       expect(event.slug).toMatch(/^wedding-[a-z0-9]{6}$/);
+      expect(mockRepo.create).toHaveBeenCalledWith(event);
+    });
+
+    it('should retry generating slug if there is a collision', async () => {
+      // First slug call returns an existing event, second call returns null (no collision)
+      const existingEvent = new EventEntity('existing', 'user1', 'wedding', 'Existing', 'wed-abc123');
+      vi.mocked(mockRepo.findBySlug)
+        .mockResolvedValueOnce(existingEvent)
+        .mockResolvedValueOnce(null);
+      vi.mocked(mockRepo.create).mockImplementation(async (e) => e);
+
+      const event = await createEvent(mockRepo, 'user1', 'wedding', 'My Wedding');
+      expect(event.slug).not.toBe('wed-abc123');
+      expect(mockRepo.findBySlug).toHaveBeenCalledTimes(2);
       expect(mockRepo.create).toHaveBeenCalledWith(event);
     });
   });

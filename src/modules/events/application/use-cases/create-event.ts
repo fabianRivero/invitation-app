@@ -10,7 +10,20 @@ export async function createEvent(
   title: string
 ): Promise<EventEntity> {
   const id = crypto.randomUUID();
-  const slug = generateSlug(type);
+  let slug = generateSlug(type);
+
+  let retries = 5;
+  while (retries > 0) {
+    const existing = await repo.findBySlug(slug);
+    if (!existing) break;
+    slug = generateSlug(type);
+    retries--;
+  }
+
+  if (retries === 0) {
+    throw new Error('Unable to generate a unique slug');
+  }
+
   const event = new EventEntity(id, userId, type, title, slug);
   return repo.create(event);
 }

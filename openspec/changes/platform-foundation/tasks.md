@@ -79,19 +79,19 @@ Chain strategy: feature-branch-chain
 
 ## Phase 4: Testing
 
-- [ ] 4.1 Unit: test `User` entity — registration validation, password hashing rules
-- [ ] 4.2 Unit: test `Event` entity — lifecycle transitions (invalid transitions throw), slug uniqueness
-- [ ] 4.3 Unit: test `submit-rsvp` use case — guest cap enforcement, rate limit edge cases
-- [ ] 4.4 Unit: test `InvitationData` value object — required fields validation
-- [ ] 4.5 Unit: test template components render correctly with `@testing-library/react` (wedding, birthday, quinceanera)
-- [ ] 4.6 Integration: test `create-event` use case against test DB (slug collision retry)
-- [ ] 4.7 Integration: test `POST /api/rsvp` — valid RSVP saved, cap enforced, rate limit returns 429
-- [ ] 4.8 E2E (Playwright): full flow — register → login → create event → publish invitation → RSVP as guest → view dashboard stats
+- [x] 4.1 Unit: test `User` entity — registration validation, password hashing rules
+- [x] 4.2 Unit: test `Event` entity — lifecycle transitions (invalid transitions throw), slug uniqueness
+- [x] 4.3 Unit: test `submit-rsvp` use case — guest cap enforcement, rate limit edge cases
+- [x] 4.4 Unit: test `InvitationData` value object — required fields validation
+- [x] 4.5 Unit: test template components render correctly with `@testing-library/react` (wedding, birthday, quinceanera)
+- [x] 4.6 Integration: test `create-event` use case against test DB (slug collision retry)
+- [x] 4.7 Integration: test `POST /api/rsvp` — valid RSVP saved, cap enforced, rate limit returns 429
+- [x] 4.8 E2E (Playwright): full flow — register → login → create event → publish invitation → RSVP as guest → view dashboard stats
 
 ## Phase 5: Cleanup & Verification
 
-- [ ] 5.1 Run `tsc --noEmit` — fix all type errors
-- [ ] 5.2 Run `eslint .` — fix all lint errors including module boundary violations
-- [ ] 5.3 Run `next build` — confirm production build succeeds
-- [ ] 5.4 Verify `app/i/[slug]` page source includes OG meta tags (manual check or Playwright assertion)
-- [ ] 5.5 Stub email adapter: create `src/modules/users/infrastructure/email-adapter.stub.ts` with no-op implementation
+- [x] 5.1 Run `tsc --noEmit` — fix all type errors
+- [x] 5.2 Run `eslint .` — fix all lint errors including module boundary violations
+- [x] 5.3 Run `next build` — confirm production build succeeds
+- [x] 5.4 Verify `app/i/[slug]` page source includes OG meta tags (manual check or Playwright assertion)
+- [x] 5.5 Stub email adapter: create `src/modules/users/infrastructure/email-adapter.stub.ts` with no-op implementation
