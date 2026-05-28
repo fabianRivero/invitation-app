@@ -55,14 +55,14 @@ Chain strategy: feature-branch-chain
 - [x] 2.5 Create use cases: `create-event.ts`, `update-event.ts`, `publish-event.ts`, `archive-event.ts`, `delete-event.ts`
 - [x] 2.6 Create `src/modules/events/presentation/actions/event-actions.ts` — Server Actions
 - [x] 2.7 Create `app/(dashboard)/events/page.tsx` (list) and `app/(dashboard)/events/[id]/page.tsx` (detail)
-- [ ] 2.8 Create `src/modules/invitations/domain/entities/invitation.ts`, `invitation-template.ts`
-- [ ] 2.9 Create `src/modules/invitations/domain/value-objects/invitation-data.ts` (typed per `design.md` interface)
-- [ ] 2.10 Create `src/modules/invitations/domain/ports/template-registry.ts` interface
-- [ ] 2.11 Create `src/modules/invitations/infrastructure/in-memory-template-registry.ts` with 3 templates registered
-- [ ] 2.12 Create `src/modules/invitations/presentation/templates/wedding.tsx`, `birthday.tsx`, `quinceanera.tsx`
-- [ ] 2.13 Create use cases: `create-invitation.ts`, `publish-invitation.ts`, `get-public-invitation.ts`
-- [ ] 2.14 Create `app/i/[slug]/page.tsx` — SSR public page with `generateMetadata()` for OG tags (returns 404/410 on invalid status)
-- [ ] 2.15 Create `app/(dashboard)/events/[id]/invitation/page.tsx` — invitation builder UI
+- [x] 2.8 Create `src/modules/invitations/domain/entities/invitation.ts`, `invitation-template.ts`
+- [x] 2.9 Create `src/modules/invitations/domain/value-objects/invitation-data.ts` (typed per `design.md` interface)
+- [x] 2.10 Create `src/modules/invitations/domain/ports/template-registry.ts` interface
+- [x] 2.11 Create `src/modules/invitations/infrastructure/in-memory-template-registry.ts` with 3 templates registered
+- [x] 2.12 Create `src/modules/invitations/presentation/templates/wedding.tsx`, `birthday.tsx`, `quinceanera.tsx`
+- [x] 2.13 Create use cases: `create-invitation.ts`, `publish-invitation.ts`, `get-public-invitation.ts`
+- [x] 2.14 Create `app/i/[slug]/page.tsx` — SSR public page with `generateMetadata()` for OG tags (returns 404/410 on invalid status)
+- [x] 2.15 Create `app/(dashboard)/events/[id]/invitation/page.tsx` — invitation builder UI
 
 ## Phase 3: Guests & Media
 
