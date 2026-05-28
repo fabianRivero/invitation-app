@@ -48,13 +48,13 @@ Chain strategy: feature-branch-chain
 
 ## Phase 2: Event & Invitation Core
 
-- [ ] 2.1 Create `src/modules/events/domain/entities/event.ts` with lifecycle validation (`draft → published → archived`)
-- [ ] 2.2 Create `src/modules/events/domain/value-objects/event-type.ts` and `slug.ts` (slug generator: `{type}-{6-char-random}`)
-- [ ] 2.3 Create `src/modules/events/domain/ports/event-repository.ts` interface
-- [ ] 2.4 Create `src/modules/events/infrastructure/prisma-event-repository.ts`
-- [ ] 2.5 Create use cases: `create-event.ts`, `update-event.ts`, `publish-event.ts`, `archive-event.ts`, `delete-event.ts`
-- [ ] 2.6 Create `src/modules/events/presentation/actions/event-actions.ts` — Server Actions
-- [ ] 2.7 Create `app/(dashboard)/events/page.tsx` (list) and `app/(dashboard)/events/[id]/page.tsx` (detail)
+- [x] 2.1 Create `src/modules/events/domain/entities/event.ts` with lifecycle validation (`draft → published → archived`)
+- [x] 2.2 Create `src/modules/events/domain/value-objects/event-type.ts` and `slug.ts` (slug generator: `{type}-{6-char-random}`)
+- [x] 2.3 Create `src/modules/events/domain/ports/event-repository.ts` interface
+- [x] 2.4 Create `src/modules/events/infrastructure/prisma-event-repository.ts`
+- [x] 2.5 Create use cases: `create-event.ts`, `update-event.ts`, `publish-event.ts`, `archive-event.ts`, `delete-event.ts`
+- [x] 2.6 Create `src/modules/events/presentation/actions/event-actions.ts` — Server Actions
+- [x] 2.7 Create `app/(dashboard)/events/page.tsx` (list) and `app/(dashboard)/events/[id]/page.tsx` (detail)
 - [ ] 2.8 Create `src/modules/invitations/domain/entities/invitation.ts`, `invitation-template.ts`
 - [ ] 2.9 Create `src/modules/invitations/domain/value-objects/invitation-data.ts` (typed per `design.md` interface)
 - [ ] 2.10 Create `src/modules/invitations/domain/ports/template-registry.ts` interface
